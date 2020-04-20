@@ -6,3 +6,5 @@
 - [python-testing](https://learning.oreilly.com/library/view/python-testing-with/9781680502848/)
 - [test-driven-development](https://learning.oreilly.com/library/view/test-driven-development-with/9781491958698/)
 - [Tiny Python 3.8](https://github.com/mattharrison/Tiny-Python-3.8-Notebook/blob/master/python38.rst)
+- [Pytest reference](https://docs.pytest.org/en/latest/reference.html)
+- [Pytest Tutorial](https://www.guru99.com/pytest-tutorial.html)
