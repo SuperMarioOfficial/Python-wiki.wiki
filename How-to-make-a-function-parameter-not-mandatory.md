@@ -1,4 +1,4 @@
-Function parameters if not needed usually need to be fulfilled with some ```''``` or ```None```, as alternative you can use ```*```` in front of the parameter.
+Function parameters if not needed usually need to be fulfilled with some ```''``` or ```None```, as alternative you can use ```*``` in front of the parameter.
 ```python
 def funct1 (name, surname, *marital_status):
      ...
