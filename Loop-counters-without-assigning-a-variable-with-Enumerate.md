@@ -4,6 +4,7 @@ Enumerate wrap each event into a list and enumerate them from 0 to n. If you pri
 (0, <span class="cls_003">1</span>)
 (1, <span class="cls_003">Penetration Testing with Kali Linux: General Course Information</span>)
 ```
+Therefore, you can just grab the first element as index or counter, and the second element for the data as shown below.
 #### Code
 ```python
             for each_div in enumerate(events):
