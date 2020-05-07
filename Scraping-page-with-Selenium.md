@@ -1,0 +1,1 @@
+- https://resources.oreilly.com/binderhub/advanced-web-scraping
