@@ -16,5 +16,8 @@ def retrieve(url=''):
 
 retrieve('https://www.python.org/events/python-events/')
 
-
 ```
+
+
+#### Documentation
+- [pluralsight web-scraping-with-beautiful-soup](https://www.pluralsight.com/guides/web-scraping-with-beautiful-soup)
