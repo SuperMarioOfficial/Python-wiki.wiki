@@ -1,3 +1,10 @@
+### syntax
+```python
+
+operation for how many times if something
+
+```
+
 ### I want to create a matrix 
 ```python
 # Nested list comprehension 
