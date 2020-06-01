@@ -1,0 +1,4 @@
+- https://data-flair.training/blogs/python-zip-function/
+- https://www.w3resource.com/python-exercises/python-json-index.php
+- https://pynative.com/python-basic-exercise-for-beginners/
+- https://people.ok.ubc.ca/ylucet/DS/Huffman.html
