@@ -1,0 +1,2 @@
+- https://rhodesmill.org/brandon/slides/2014-07-pyohio/strace/
+- https://blog.ionelmc.ro/2013/06/05/python-debugging-tools/
