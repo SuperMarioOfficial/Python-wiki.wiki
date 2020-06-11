@@ -14,10 +14,11 @@ key:
 
 value_I_want = x['key']['key']['key']
 ---------------------------------
+```
+```
 
-
-json.dumps(openfile) -> write a json file to a file        (export)
-json.loads(openfile) -> load a file and return a json file (import)
+json.dumps(openfile) -> write a json to a file        (export)
+json.loads(openfile) -> load a json file and return a json object (import)
 
 with open('data.txt', 'w+') as outfile:
    try:
