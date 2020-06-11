@@ -3,7 +3,7 @@
 
 - **json.dumps()** takes in a json object and returns a string.
 
-## Basic workflow
+## Basic workflow from request to write out a json file
 ```python
 import requests
 import json
