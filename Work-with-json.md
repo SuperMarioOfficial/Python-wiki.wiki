@@ -3,7 +3,23 @@
 
 - **json.dumps()** takes in a json object and returns a string.
 
+## Basic workflow
+```python
+import requests
+import json
+resp = requests.get("https://status.github.com/api/status.json")
+####  the beginning of the relevant code for resp.json():
+txt = resp.text
+obj = json.loads(txt)
+##### the end of the relevant code
+print(type(obj))
+# <class 'dict'>
+print(obj)
+# {'last_updated': '2015-04-20T12:36:05Z', 'status': 'good'}
 
+with open('output.json', 'w') as file:
+     file.write(json.dumps(obj))
+```
 ## Dump vs dumps
 ![](https://pynative.com/wp-content/uploads/2020/01/python_json_encoding_and_serialization_using_dump_and_dumps.jpg)
 
