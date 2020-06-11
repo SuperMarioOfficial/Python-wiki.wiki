@@ -7,7 +7,7 @@
 ## Dump vs dumps
 ![](https://pynative.com/wp-content/uploads/2020/01/python_json_encoding_and_serialization_using_dump_and_dumps.jpg)
 
-```
+```python
 ## json dumps and dump (export)
 Write out a json file. In this example, a json object is passed in the json.dumps() function, and its data is extracted and returned in the form of a string:   
 ```python
