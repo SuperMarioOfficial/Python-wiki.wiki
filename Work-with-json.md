@@ -32,15 +32,16 @@ with open('data.txt', 'w+') as outfile:
 ```python
 with open('myfile.json','r+') as openfile:
   data = json.loads(openfile)
-  try:
-    my_value = data['key']['key']
-  except:
-    pass
-
-for p in data['key']:
+try:
+   my_value = data['key']['key']
+   for p in data['key']:
         print('Name: ' + p['name'])
         print('Website: ' + p['website'])
         print('From: ' + p['from'])
         print('')
+except:
+   pass
+
+
 
 ```
