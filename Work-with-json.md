@@ -22,7 +22,7 @@ json.dumps(openfile, indent=4, sort_keys=True)
 
 with open('data.json', 'w+') as outfile:
    try:
-     json.dump(data, outfile, indent=4, sort_keys=True)
+     json.dumps(data, outfile, indent=4, sort_keys=True)
    except:
      pass
 ```
