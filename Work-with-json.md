@@ -1,3 +1,9 @@
+## Basic concepts
+- **json.loads()** takes in a string and returns a json object.
+
+- **json.dumps()** takes in a json object and returns a string.
+
+
 ## Dump vs dumps
 ![](https://pynative.com/wp-content/uploads/2020/01/python_json_encoding_and_serialization_using_dump_and_dumps.jpg)
 
