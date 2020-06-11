@@ -15,20 +15,19 @@ key:
 value_I_want = x['key']['key']['key']
 ---------------------------------
 ```
+## json dump (export)
+write a json to a file   
 ```python
-# (export)
-# -> write a json to a file   
 json.dumps(openfile, indent=4, sort_keys=True)  
-# (import)    
-# -> load a json file and return a json object 
-json.loads(openfile) 
 
-with open('data.txt', 'w+') as outfile:
+with open('data.json', 'w+') as outfile:
    try:
-     json.dumps(data, outfile, indent=4, sort_keys=True)
+     json.dump(data, outfile, indent=4, sort_keys=True)
    except:
      pass
 ```
+## Json load (import)    
+load a json file and return a json object 
 ```python
 with open('myfile.json','r+') as openfile:
   data = json.loads(openfile)
